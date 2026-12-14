@@ -4,6 +4,10 @@
   "remote": "uladziislau/gws-latest-angular-template",
   "class": "tool",
   "lifecycle": "active",
+  "ui": {
+    "hasGui": false,
+    "surface": "none"
+  },
   "stateSource": {
     "type": "backlog",
     "path": "data/modules/development/tasks.development.json"
